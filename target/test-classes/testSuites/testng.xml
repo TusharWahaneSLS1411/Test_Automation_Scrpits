@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><suite name="AutoGenSuite">
+    <!--Suite-->
+    <test name="AutoGenTest" preserve-order="true">
+        <!--Test-->
+        <classes>
+            <class name="com.sodales.ztestrp.test.ZtestRPTest_1127180459"/>
+        </classes>
+    </test>
+</suite>
